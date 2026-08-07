@@ -1,0 +1,6 @@
+{
+  "name": "SocialSync - Multi-Platform Auto Publisher",
+  "description": "Cross-post content, captions, hashtags, and media simultaneously across Instagram, Instagram Story, Facebook, Facebook Page, and Twitter/X with AI generation and step-by-step setup guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
